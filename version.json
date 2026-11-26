@@ -1,11 +1,11 @@
 {
-  "version": "2.4.1",
+  "version": "2.4.2",
   "download_url": "https://forblitz.ru/modifications/other/olenemer-xvm-extended-visualization-mod/23398",
-  "update_url": "https://raw.githubusercontent.com/Bilko1488/OlenemerTanks/main/Olenemer-2.4.1.exe",
-  "update_sha256": "d058406e8043afb7086564efd4359b9dec62c8a4586a61f6ccf7973614f6b4e9",
-  "changelog_ru": "• Починено под актуальную версию Lesta (26.10).",
-  "changelog_en": "• Fixed for the current Lesta version (26.10).",
-  "changelog_uk": "• Виправлено під актуальну версію Lesta (26.10).",
+  "update_url": "https://raw.githubusercontent.com/Bilko1488/OlenemerTanks/main/Olenemer-2.4.2.exe",
+  "update_sha256": "9abad7387ad2740f04988ca507490dc1be1b446bbc87853b895c7886cc331267",
+  "changelog_ru": "• Починено под актуальные версии Wargaming (11.22: Steam, WGC, Microsoft Store) и Lesta (26.12).",
+  "changelog_en": "• Fixed for the current Wargaming (11.22: Steam, WGC, Microsoft Store) and Lesta (26.12) versions.",
+  "changelog_uk": "• Виправлено під актуальні версії Wargaming (11.22: Steam, WGC, Microsoft Store) і Lesta (26.12).",
   "nick_replacements": {
     "wg": [
       { "original": "ex_iibris", "replacement": "FloXeR" },
@@ -32,5 +32,5 @@
       "button_url": "https://blitzinfo.app/"
     }
   ],
-  "released": "2026-10-01T15:27:21Z"
+  "released": "2026-11-26T07:47:28Z"
 }
