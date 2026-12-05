@@ -1,11 +1,11 @@
 {
-  "version": "2.4.2",
+  "version": "2.4.3",
   "download_url": "https://forblitz.ru/modifications/other/olenemer-xvm-extended-visualization-mod/23398",
-  "update_url": "https://raw.githubusercontent.com/Bilko1488/OlenemerTanks/main/Olenemer-2.4.2.exe",
-  "update_sha256": "9abad7387ad2740f04988ca507490dc1be1b446bbc87853b895c7886cc331267",
-  "changelog_ru": "• Починено под актуальные версии Wargaming (11.22: Steam, WGC, Microsoft Store) и Lesta (26.12).",
-  "changelog_en": "• Fixed for the current Wargaming (11.22: Steam, WGC, Microsoft Store) and Lesta (26.12) versions.",
-  "changelog_uk": "• Виправлено під актуальні версії Wargaming (11.22: Steam, WGC, Microsoft Store) і Lesta (26.12).",
+  "update_url": "https://raw.githubusercontent.com/Bilko1488/OlenemerTanks/main/Olenemer-2.4.3.exe",
+  "update_sha256": "ea0a3872611ea798d8b63cf99b9f6757f4268c0c22547d0621813f432a953ea5",
+  "changelog_ru": "• Тест-танки в окне статистики боя определяются по номеру танка, а не по названию. Список танков и тест-статус берутся из данных BlitzInfo и обновляются сами с выходом новой версии игры.\n• Lesta: виджет отметки берёт танк боя, а не выбранный в ангаре.",
+  "changelog_en": "• Test vehicles in the battle stats window are recognised by vehicle id, not by name. The vehicle list and test status come from BlitzInfo data and update on their own when a new game version comes out.\n• Lesta: the gun mark widget uses the vehicle of the battle, not the one selected in the garage.",
+  "changelog_uk": "• Тест-танки у вікні статистики бою визначаються за номером танка, а не за назвою. Список танків і тест-статус беруться з даних BlitzInfo й оновлюються самі з виходом нової версії гри.\n• Lesta: віджет позначки бере танк бою, а не вибраний в ангарі.",
   "nick_replacements": {
     "wg": [
       { "original": "ex_iibris", "replacement": "FloXeR" },
@@ -32,5 +32,5 @@
       "button_url": "https://blitzinfo.app/"
     }
   ],
-  "released": "2026-11-26T07:47:28Z"
+  "released": "2026-12-05T11:17:54Z"
 }
